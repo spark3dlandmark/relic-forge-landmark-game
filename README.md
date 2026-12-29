@@ -1,2 +1,20 @@
-# relic-forge-landmark-game
-Relic Forge (神装远征) — a free browser loot game across 8 world landmarks, built as a single-file Three.js game.
+# Relic Forge 《神装远征》
+
+一款免费的浏览器刷宝游戏：穿越 8 处世界地标副本，锻造属于你的神装。
+
+## 故事
+远古神器碎片散落在世界各地的地标之下。你是远征者，逐一挑战地标副本，收集装备与词条，把散落的碎片重新锻造成神装。
+
+## 玩法
+- 8 个世界地标主题副本，逐关推进
+- 6 档装备品质，掉落随机词条，刷出极品组合
+- 装备强化：成功率随等级下降，考验取舍与运气
+- 无需安装，打开链接即可游玩
+
+## 立即游玩
+https://www.spark3d.top/ug?id=ug_my11g8d2bnnr
+
+## 技术
+- Three.js 3D 渲染
+- 单文件构建，轻量加载
+- 随机词条与强化概率系统驱动刷宝循环
